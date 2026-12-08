@@ -1,0 +1,12 @@
+# Luminary backend dependencies (UTF-8; install with: pip install -r requirements.txt)
+Django>=4.2,<4.3
+djangorestframework==3.14.0
+djangorestframework-simplejwt>=5.3,<6
+drf-nested-routers>=0.94,<1
+drf-yasg>=1.21.7,<2
+django-cors-headers==3.14.0
+django-jazzmin==2.6.0
+python-decouple>=3.8,<4
+shortuuid>=1.0,<2
+Pillow>=10.0
+google-genai>=1.0
